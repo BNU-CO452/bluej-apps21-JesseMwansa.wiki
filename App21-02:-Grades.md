@@ -87,7 +87,7 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link 1](https://github.com/BNU-CO452/bluej-apps21-JesseMwansa/commit/8b7be93b5a83d89df5d5d97c323039651c5a585a )    
+[Link 1](https://github.com/BNU-CO452/bluej-apps21-JesseMwansa/blob/master/app212-grades/testing%20stage%202)    
 [Link 2](https://github.com/BNU-CO452/bluej-apps21-JesseMwansa/commit/4c40b5e10f1c8d6cb0fc7660d923c8dc8fe31fbd)
 
 ## Evaluation
