@@ -45,7 +45,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 *To be replaced by the student*
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
+![Class Diagram]()
 
 ## Testing Stage 1
 
@@ -87,8 +87,8 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-https://github.com/BNU-CO452/bluej-apps21-JesseMwansa/commit/8b7be93b5a83d89df5d5d97c323039651c5a585a     
-https://github.com/BNU-CO452/bluej-apps21-JesseMwansa/commit/4c40b5e10f1c8d6cb0fc7660d923c8dc8fe31fbd
+[Link 1](https://github.com/BNU-CO452/bluej-apps21-JesseMwansa/commit/8b7be93b5a83d89df5d5d97c323039651c5a585a )    
+[Link 2](https://github.com/BNU-CO452/bluej-apps21-JesseMwansa/commit/4c40b5e10f1c8d6cb0fc7660d923c8dc8fe31fbd)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
